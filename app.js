@@ -32,7 +32,7 @@ modal.innerHTML = `
     <img class="modal-imagem" alt="">
     <h3 class="modal-titulo"></h3>
     <p class="modal-descricao"></p>
-    <a class="modal-whatsapp" target="_blank" rel="noopener">Solicitar orçamento no WhatsApp</a>
+    <a class="modal-whatsapp" target="_blank" rel="noopener">Solicitar orçamento</a>
   </div>
 `;
 document.body.appendChild(modal);
