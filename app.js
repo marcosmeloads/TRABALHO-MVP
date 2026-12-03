@@ -1,4 +1,4 @@
-const NUMERO_WHATSAPP = "5579999999999";
+const NUMERO_WHATSAPP = "5579981396008";
 const produtos = [
   {
     nome: "MARCENARIA",
@@ -49,12 +49,12 @@ function abrirModal(produto) {
   modalTitulo.textContent = produto.nome;
   modalDescricao.textContent = produto.descricao;
 
-  const mensagem = "Olá! Gostaria de um orçamento de " + produto.nome;
+  const mensagem = "Olá! Gostaria de Solicitar um orçamento de " + produto.nome;
   modalWhatsapp.href =
     "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(mensagem);
 
   modal.hidden = false;
-  document.body.style.overflow = "hidden"; // trava a rolagem do fundo
+  document.body.style.overflow = "hidden";
 }
 
 function fecharModal() {
@@ -62,7 +62,6 @@ function fecharModal() {
   document.body.style.overflow = "";
 }
 
-// Fecha ao clicar no X ou fora da caixa
 modal.addEventListener("click", function(evento) {
   if (
     evento.target === modal ||
@@ -72,7 +71,6 @@ modal.addEventListener("click", function(evento) {
   }
 });
 
-// Fecha com a tecla Esc
 document.addEventListener("keydown", function(evento) {
   if (evento.key === "Escape" && !modal.hidden) {
     fecharModal();
