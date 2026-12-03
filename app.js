@@ -49,7 +49,7 @@ function abrirModal(produto) {
   modalTitulo.textContent = produto.nome;
   modalDescricao.textContent = produto.descricao;
 
-  const mensagem = "Olá! Gostaria de Solicitar um orçamento de " + produto.nome;
+  const mensagem = "Olá! Gostaria de Abrir um Orçamento com a Equipe de " + produto.nome;
   modalWhatsapp.href =
     "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(mensagem);
 
